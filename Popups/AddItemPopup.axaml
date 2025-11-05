@@ -1,0 +1,24 @@
+<Window
+    x:Class="WatchOrderApp.Popups.AddItemPopup"
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="clr-namespace:WatchOrderApp.Popups"
+    Title="{Binding WindowTitle}"
+    Width="300"
+    Height="150"
+    x:DataType="local:AddItemPopup"
+    CanResize="False"
+    WindowStartupLocation="CenterOwner">
+
+    <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+        <TextBox
+            x:Name="InputTextBox"
+            Width="250"
+            Margin="10"
+            Watermark="{Binding Watermark}" />
+        <Button
+            Margin="10"
+            Click="Confirm_Click"
+            Content="Add" />
+    </StackPanel>
+</Window>
